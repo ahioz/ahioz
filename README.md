@@ -11,7 +11,7 @@ I lead finance functions end to end: month-end close, financial reporting, budge
 - Cash flow and working capital management
 - Zakat & VAT (ZATCA) compliance
 - Financial modelling, valuation and management reporting
-- Hospitality, real estate and construction
+- Industries: manufacturing, hospitality, real estate and construction
 
 ### 🛠️ Tools
 
