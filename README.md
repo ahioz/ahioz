@@ -15,6 +15,9 @@ Free, bilingual (English / Arabic) Excel models, each built around a real financ
 | [Financial Distress Prediction](https://github.com/ahioz/finance-excel-toolkit/tree/main/03-financial-distress-prediction) | How close is the company to financial distress? |
 | [13-Week Cash Flow](https://github.com/ahioz/finance-excel-toolkit/tree/main/04-cash-flow-13-week) | Do we get through the next quarter, and how much facility do we need? |
 | [Budget & Variance](https://github.com/ahioz/finance-excel-toolkit/tree/main/05-budget-variance-analysis) | Why did EBITDA miss when revenue beat budget? |
+| [Break-Even & Profitability](https://github.com/ahioz/finance-excel-toolkit/tree/main/09-break-even-profitability) | How far can sales fall before a loss, and what does a discount really cost? |
+| [Menu Engineering](https://github.com/ahioz/finance-excel-toolkit/tree/main/10-menu-engineering) | Which dishes earn the money, and which ones only sell? |
+| [Receivables Aging & Collection Forecast](https://github.com/ahioz/finance-excel-toolkit/tree/main/11-ar-aging-collection-forecast) | When will the cash arrive, and how much of it never will? |
 | [Accounting](https://github.com/ahioz/finance-excel-toolkit/tree/main/06-accounting-system) · [Inventory](https://github.com/ahioz/finance-excel-toolkit/tree/main/07-inventory-management) · [HR & Payroll](https://github.com/ahioz/finance-excel-toolkit/tree/main/08-hr-payroll) | Ready-made systems for small and mid-size companies |
 
 
@@ -31,6 +34,6 @@ Free, bilingual (English / Arabic) Excel models, each built around a real financ
 
 <div dir="rtl">
 
-**أحمد حمدي**: مدير مالي ومراقب مالي في الرياض. أشارك نماذج Excel مجانية بالعربي والإنجليزي لفرق المالية: التقييم، والتحليل المالي، والتدفقات النقدية، والموازنات، وأنظمة المحاسبة والمخازن والرواتب.
+**أحمد حمدي**: مدير مالي ومراقب مالي في الرياض. أشارك نماذج Excel مجانية بالعربي والإنجليزي لفرق المالية: التقييم، والتحليل المالي، والتدفقات النقدية، والموازنات، ونقطة التعادل، وهندسة قوائم الطعام، والذمم المدينة، وأنظمة المحاسبة والمخازن والرواتب.
 
 </div>
